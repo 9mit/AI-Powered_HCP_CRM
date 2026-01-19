@@ -1,4 +1,5 @@
 # AI-First HCP CRM
+<img width="1910" height="1027" alt="Screenshot 2026-01-19 183154" src="https://github.com/user-attachments/assets/7220ffba-e4e5-4f09-b835-2c9b26abe028" />
 
 An AI-powered Customer Relationship Management system for Healthcare Professional (HCP) interactions, featuring natural language processing and automatic form population.
 
